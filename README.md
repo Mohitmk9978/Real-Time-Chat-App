@@ -7,7 +7,7 @@ A **full-stack real-time chat application** built with **MERN Stack** and **Sock
 ![Status](https://img.shields.io/badge/Status-Live-success)
 
 🌐 **Live Demo:** [https://chacomtlyy-mern.onrender./](https://chatlyy-mern.onrender.com/)  
-📂 **GitHub Repo:** [https://github.com/zaid-malik123/realTimeChatApp](https://github.com/Mohitkumar850/realTimeChatApp.git)
+📂 **GitHub Repo:** [https://github.com/Mohitkumar850/realTimeChatApp](https://github.com/Mohitkumar850/realTimeChatApp.git)
 
 ---
 
@@ -38,7 +38,7 @@ A **full-stack real-time chat application** built with **MERN Stack** and **Sock
 
  **Clone the repository**
    ```bash
-   git clone https://github.com/zaid-malik123/realTimeChatApp.git
+   git clone https://github.com/Mohitkumar850/realTimeChatApp.git
    cd realTimeChatApp
 Install dependencies
 
@@ -95,4 +95,4 @@ Submit a Pull Request
 
 This project is licensed under the MIT License – feel free to use and modify.
 
-Made with ❤️ by Mohd Zaid Malik
+Made with ❤️ by Mohit Kumar
